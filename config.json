@@ -1,0 +1,9 @@
+{
+  "queries": [
+    "halteres ajustáveis",
+    "air fryer",
+    "ventilador de mesa"
+  ],
+  "limit_per_query": 20,
+  "minimum_discount_percent": 10
+}
